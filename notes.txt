@@ -1,1 +1,3 @@
 line one
+line two (commit A)
+line three (commit B, after approval)
